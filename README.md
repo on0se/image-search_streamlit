@@ -1,4 +1,4 @@
-# image-search_streamlit
+# PhotoFinder_streamlit
 
 [PhotoFinder](https://github.com/on0se/PhotoFinder) の初期版。Streamlit で実装したもの。
 
